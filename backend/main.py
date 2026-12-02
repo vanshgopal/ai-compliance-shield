@@ -390,8 +390,8 @@ async def create_order(request: Request):
         currency = str(body.get("currency", "EUR")).upper()
 
         prices = {
-            "INR": {"starter": 2499900, "professional": 5999900, "enterprise": 9999900},
-            "EUR": {"starter": 29900, "professional": 69900, "enterprise": 119900},
+            "INR": {"starter": 849900, "professional": 1699900, "enterprise": 2999900},
+            "EUR": {"starter": 9900, "professional": 19900, "enterprise": 34900},
         }
         if plan not in {"starter", "professional", "enterprise"}:
             raise HTTPException(status_code=400, detail="Invalid plan")
