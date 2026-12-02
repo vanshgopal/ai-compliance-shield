@@ -1002,3 +1002,74 @@ footer {
         min-height: 0;
     }
 }
+
+/* Pricing cards: explicit layout for price, duration and billing label */
+.pricing-card .pricing-header .price {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    margin: 22px 0 28px !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+}
+
+.pricing-card .pricing-header .price .price-amount {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: clamp(2.6rem, 4vw, 3.15rem) !important;
+    line-height: 1.08 !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.045em !important;
+    color: var(--gray-900) !important;
+    white-space: nowrap !important;
+}
+
+.pricing-card .pricing-header .price .price-period {
+    display: block !important;
+    width: 100% !important;
+    margin: 10px 0 0 !important;
+    padding: 0 !important;
+    font-size: 1rem !important;
+    line-height: 1.45 !important;
+    font-weight: 600 !important;
+    color: var(--gray-600) !important;
+}
+
+.pricing-card .pricing-header .price .price-billing {
+    display: inline-flex !important;
+    align-items: center !important;
+    width: fit-content !important;
+    margin: 12px 0 0 !important;
+    padding: 7px 11px !important;
+    border-radius: 6px !important;
+    background: #eff6ff !important;
+    color: #1d4ed8 !important;
+    font-size: 0.68rem !important;
+    line-height: 1.2 !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    white-space: nowrap !important;
+}
+
+.pricing-card .pricing-header {
+    min-height: 190px;
+}
+
+.pricing-card {
+    overflow: visible;
+}
+
+@media (max-width: 768px) {
+    .pricing-card .pricing-header {
+        min-height: 0;
+    }
+
+    .pricing-card .pricing-header .price .price-amount {
+        font-size: 2.65rem !important;
+    }
+}
