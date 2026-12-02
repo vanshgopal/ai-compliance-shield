@@ -916,3 +916,89 @@ footer {
         gap: 24px;
     }
 }
+
+/* Refined pricing presentation */
+.pricing-grid {
+    align-items: stretch;
+    margin-top: 32px;
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.pricing-card:hover {
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.09);
+}
+
+.pricing-card.featured {
+    background: linear-gradient(180deg, #f8fbff 0%, #ffffff 42%);
+    box-shadow: 0 14px 34px rgba(37, 99, 235, 0.12);
+}
+
+.pricing-header {
+    min-height: 142px;
+}
+
+.price {
+    margin: 18px 0 26px;
+    line-height: 1.1;
+}
+
+.price .price-amount {
+    display: block;
+    font-size: clamp(2.5rem, 4vw, 3rem);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    color: var(--gray-900);
+}
+
+.price .price-period {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    font-weight: 600;
+    color: var(--gray-600);
+}
+
+.price .price-billing {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 9px;
+    border-radius: 5px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 0.68rem;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+}
+
+.pricing-features {
+    flex: 1;
+}
+
+.pricing-card .btn {
+    margin-top: 18px;
+}
+
+@media (max-width: 768px) {
+    .pricing-grid {
+        gap: 20px;
+    }
+
+    .pricing-card {
+        min-height: auto;
+    }
+
+    .pricing-header {
+        min-height: 0;
+    }
+}
