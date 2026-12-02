@@ -518,6 +518,16 @@ nav {
     color: var(--gray-500);
 }
 
+.price .price-period {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--gray-500);
+}
+
 .currency-label.active {
     background: #fff;
     color: var(--gray-900);
