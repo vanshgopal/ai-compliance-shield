@@ -390,7 +390,6 @@ async def create_order(request: Request):
         currency = str(body.get("currency", "EUR")).upper()
 
         prices = {
-            "INR": {"starter": 849900, "professional": 1699900, "enterprise": 2999900},
             "EUR": {"starter": 9900, "professional": 19900, "enterprise": 34900},
         }
         if plan not in {"starter", "professional", "enterprise"}:
