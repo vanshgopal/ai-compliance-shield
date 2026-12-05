@@ -147,10 +147,10 @@ PAGES = {
         ],
     },
     "tool": {
-        "name": "EU AI Act compliance tool",
-        "h1": "EU AI Act Compliance Tool for AI Teams",
+        "name": "EU AI Act code scanner",
+        "h1": "EU AI Act Code Scanner for Source Code and Configuration",
         "intro": (
-            "AI Compliance Shield is a technical first-pass EU AI Act compliance tool for AI teams, "
+            "AI Compliance Shield is a technical first-pass EU AI Act code scanner for AI teams, "
             "developers and SaaS businesses. It reviews supported source-code and configuration files "
             "for technical signals, potential gaps and remediation opportunities. The result is intended "
             "to guide further engineering and compliance review; it is not legal advice or certification."
