@@ -529,8 +529,6 @@ def _jsonld(key, data):
         "@type": "Article",
         "headline": _title_for(key, data),
         "description": _description_for(key, data),
-        "datePublished": "2026-09-05",
-        "dateModified": "2026-09-05",
         "publisher": {"@type": "Organization", "name": "AI Compliance Shield"},
         "mainEntityOfPage": f"{BASE_URL}/{_keyword_slug(key)}",
     }
@@ -622,7 +620,7 @@ def _shell(*, meta_title, description, keywords, canonical_url, jsonld, tag_line
             <div class="article-head">
                 <span class="tag">{html.escape(tag_line)}</span>
                 <h1>{html.escape(h1)}</h1>
-                <p class="article-meta">Updated September 2026 · EU AI Act (Regulation (EU) 2024/1689)</p>
+                <p class="article-meta">EU AI Act · Regulation (EU) 2024/1689</p>
             </div>
 
             {intro_html}
