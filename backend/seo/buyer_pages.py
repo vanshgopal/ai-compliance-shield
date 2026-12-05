@@ -95,74 +95,114 @@ PAGES = {
     },
     "software": {
         "name": "EU AI Act compliance software",
-        "h1": "EU AI Act Compliance Software — Features, Pricing & Comparison (2026)",
+        "h1": "EU AI Act Compliance Software for AI Teams: Features and Pricing",
         "intro": (
-            "Choosing EU AI Act compliance software means choosing between document-heavy tools, "
-            "consulting retainer wheels, and automated code scanners. This page explains what "
-            "compliance software should actually do, what it should cost, and how AI Compliance "
-            "Shield compares."
+            "EU AI Act compliance software can support different parts of a compliance programme, "
+            "from policy management and risk workflows to technical evidence reviews. AI Compliance "
+            "Shield focuses on one specific part: a first-pass technical scan of supported source-code "
+            "and configuration files to help AI teams identify potential gaps for human review."
         ),
         "sections": [
-            ("The four jobs compliance software must do",
-             "Good AI Act software: (1) classifies your systems into risk tiers, (2) checks your "
-             "actual code and configuration against the requirements, (3) produces an evidence-"
-             "based report and remediation plan, and (4) keeps that evidence current as your code "
-             "changes. Anything less is a checkbox tool, not a compliance system."),
-            ("Where the industry overcharges",
-             "Most AI compliance products are policy templates or consulting slidedecks. They "
-             "charge five figures for PDFs that cannot see your code. An automated scanner checks "
-             "the deployable reality — which is what regulators actually inspect — at a fraction "
-             "of the cost."),
-            ("What AI Compliance Shield offers",
-             "Free first scan, 57+ industry-specific compliance guides, automated requirement "
-             "matching against your codebase, a 0-100 compliance score, prioritized remediation, "
-             "team dashboards, and plans from EUR 299/month without a multi-year contract."),
+            ("What to look for in EU AI Act compliance software",
+             "Start with your actual needs. Some organisations need a governance workspace for policies, "
+             "roles, approvals and evidence registers. Engineering teams may also need technical checks "
+             "that inspect supported source files, configuration and dependencies. Confirm which tasks "
+             "a product performs itself, which require manual input, and which require qualified legal "
+             "or conformity-assessment support."),
+            ("What AI Compliance Shield is designed to do",
+             "AI Compliance Shield reviews supported project files for technical signals such as AI and "
+             "machine-learning libraries, model or inference patterns, dependency information and selected "
+             "configuration risks. It produces a score and remediation-oriented findings to help a team "
+             "decide what to investigate next. It is a technical first-pass tool, not a complete AI "
+             "governance management system."),
+            ("Plans and one-time pricing",
+             "The Free plan includes one scan per month. Paid access is purchased once: Starter is €99 "
+             "for 6 months, Professional is €199 for 12 months, and Enterprise is €349 for 5 years. "
+             "Review the pricing page for the current feature limits and support included with each plan."),
+            ("Who may find a technical scanner useful",
+             "The scanner is intended for developers, AI product teams, startups and SaaS businesses that "
+             "want an initial technical review of supported code and configuration. It can support teams "
+             "building or supplying AI systems for EU markets, including teams based outside the EU; "
+             "whether the Act applies depends on the facts and scope rules for the particular system."),
+            ("What a scanner cannot replace",
+             "A source-code scan cannot establish every fact needed for legal risk classification, prove "
+             "that an organisation meets every applicable obligation, or issue a conformity assessment "
+             "or certification. Combine technical findings with intended-purpose analysis, organisational "
+             "records, human review and qualified legal advice where required."),
         ],
         "faqs": [
-            ("Is it really a code scanner?",
-             "Yes. Point it at your repo and it checks code, configuration and model definitions "
-             "against the EU AI Act requirement engine."),
-            ("Is my code safe?",
-             "Scanning runs against your files; your source only leaves your machine if you "
-             "explicitly upload it, and it is never stored or shared."),
-            ("Can we try before paying?",
-             "Yes — the first scan is free, no signup required."),
+            ("Is AI Compliance Shield a full AI governance platform?",
+             "No. It focuses on a technical first-pass review of supported source-code and configuration "
+             "files. It does not replace policy management, organisational governance, legal advice or "
+             "a formal conformity assessment."),
+            ("How much does it cost?",
+             "The Free plan includes one scan per month. Paid plans are one-time payments: €99 for "
+             "6 months, €199 for 12 months, or €349 for 5 years."),
+            ("Does it classify my AI system as high-risk?",
+             "No. The scan surfaces technical signals and potential gaps. Risk classification depends "
+             "on the system's intended purpose, context of use and applicable legal criteria."),
+            ("Should I upload secrets or personal data?",
+             "No. Remove passwords, API keys, access tokens, personal data and other sensitive material "
+             "before submitting project files. Review the Privacy Policy for details about data handling."),
         ],
     },
     "tool": {
         "name": "EU AI Act compliance tool",
-        "h1": "Free EU AI Act Compliance Tool — Check Your AI in 2 Minutes",
+        "h1": "EU AI Act Compliance Tool for AI Teams",
         "intro": (
-            "A compliance tool should give you an answer quickly. The EU AI Act obligations are "
-            "complex, but finding out where you stand does not have to be. This free tool scans "
-            "your AI codebase and returns an EU AI Act compliance score in about two minutes — "
-            "no signup, no code stored."
+            "AI Compliance Shield is a technical first-pass EU AI Act compliance tool for AI teams, "
+            "developers and SaaS businesses. It reviews supported source-code and configuration files "
+            "for technical signals, potential gaps and remediation opportunities. The result is intended "
+            "to guide further engineering and compliance review; it is not legal advice or certification."
         ),
         "sections": [
-            ("What the tool checks",
-             "It matches your code, configuration and dependencies against the Act's requirement "
-             "areas: risk management, data governance, technical documentation, record-keeping, "
-             "transparency, human oversight, and accuracy, robustness and cybersecurity. The "
-             "output is a coverage score per requirement."),
-            ("How to use it",
-             "Upload your project or point the scanner at a local path. The scan runs, the report "
-             "renders, and you get a prioritized list of gaps to fix. Teams that sell into the EU "
-             "from anywhere can use it — the Act applies to non-EU providers too."),
-            ("What the score means",
-             "The 0-100 score measures how much of the requirement engine your system already "
-             "satisfies. It is not legal advice and does not replace a formal conformity "
-             "assessment — it is the fastest evidence-based starting point available."),
+            ("What this EU AI Act compliance tool checks",
+             "The scanner reviews supported project files for AI and machine-learning libraries, model "
+             "training and inference patterns, dependency information and selected configuration risks. "
+             "It helps teams find technical evidence that may be relevant to their review. It does not "
+             "infer every legal obligation from code alone."),
+            ("What you receive after a scan",
+             "The scan provides a score, technical findings and remediation-oriented information in a "
+             "report. Use those findings to identify files and areas that need attention, assign an "
+             "engineering owner, gather supporting documentation and decide which issues need deeper "
+             "assessment. Treat the score as a technical signal, not a legal compliance verdict."),
+            ("How to run a first technical scan",
+             "Choose a supported scan method and submit the project files or source location accepted by "
+             "the scanner. The current upload guidance lists Python, JavaScript, TypeScript, Java, Go and "
+             "other supported formats. Remove passwords, API keys, access tokens and personal data before "
+             "submitting files. Review the findings with the people responsible for the AI system."),
+            ("Who should use an EU AI Act scanner",
+             "The tool is designed for software developers, AI engineering teams, startups and SaaS "
+             "businesses that want an initial review of technical signals in their projects. It can be "
+             "used by teams operating inside or outside the EU. Whether the EU AI Act applies to a "
+             "particular provider, deployer or system depends on the Act's scope and the facts of use."),
+            ("What the score does and does not mean",
+             "A score summarises the scanner's technical checks; it does not prove that a system is "
+             "compliant, determine its legal risk category, or replace required documentation, governance "
+             "or conformity assessment. Use the report as one input to a wider review of intended purpose, "
+             "risk, data, transparency, human oversight and operational controls."),
+            ("Free access and paid plans",
+             "The Free plan includes one scan per month. If your team needs more scanning capacity or "
+             "additional features, paid access is available as a one-time payment: Starter €99 for "
+             "6 months, Professional €199 for 12 months, and Enterprise €349 for 5 years. See the "
+             "pricing page for the current plan details."),
         ],
         "faqs": [
-            ("Is the tool really free?",
-             "The first scan is free and unlimited in scope. Recurring scans and dashboards are "
-             "part of paid plans."),
-            ("Does it need EU access?",
-             "No. Use it from anywhere; the tool checks against EU rules regardless of your "
-             "location."),
-            ("How accurate is the score?",
-             "It reflects technical code patterns against the requirement list. Use it to find "
-             "and fix gaps, then have a professional confirm legal conformity."),
+            ("Is this EU AI Act compliance tool free?",
+             "A Free plan is available and includes one scan per month. Paid plans provide additional "
+             "access and features; the pricing page lists the current limits."),
+            ("Does the tool certify EU AI Act compliance?",
+             "No. It identifies technical signals and potential gaps in supported files. It does not "
+             "provide legal advice, determine every applicable obligation or issue certification."),
+            ("Does the tool decide whether my system is high-risk?",
+             "No. Risk classification depends on intended purpose, context of use and the relevant "
+             "provisions of the Act. Have the classification reviewed by a suitably qualified person."),
+            ("Which programming languages are supported?",
+             "The current upload guidance lists Python, JavaScript, TypeScript, Java, Go and other "
+             "supported formats. Check the scan form for the accepted files and methods."),
+            ("How should I prepare files for scanning?",
+             "Remove passwords, API keys, access tokens, personal data and other sensitive information "
+             "before submitting files. Read the Privacy Policy for information about data handling."),
         ],
     },
     "risk-assessment": {
@@ -272,11 +312,9 @@ def build_page(key: str):
 
     jsonld = json.dumps({
         "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": data["h1"],
+        "@type": "WebPage",
+        "name": data["h1"],
         "description": description,
-        "datePublished": "2026-09-08",
-        "dateModified": "2026-09-08",
         "publisher": {"@type": "Organization", "name": "AI Compliance Shield"},
         "mainEntityOfPage": url,
     }, ensure_ascii=False, indent=2)
