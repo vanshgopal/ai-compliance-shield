@@ -518,8 +518,8 @@ def _description_for(key, data):
     # Unique, readable snippets for each industry page. Avoid repetitive
     # boilerplate and keep descriptions within typical search-result lengths.
     return (
-        f"Understand EU AI Act rules for {data['title']}: likely risk tier, key obligations "
-        f"and practical controls. Scan your code to identify potential technical gaps."
+        f"EU AI Act guidance for {data['title']}: key risk considerations, obligations and "
+        f"practical controls. Scan supported code for technical signals and potential gaps."
     )
 
 
@@ -703,8 +703,9 @@ def build_page(key: str) -> str:
     risk_box_html = (
         '<div class="risk-box">'
         f"<strong>Typical risk tier: {html.escape(data['risk'])}</strong><br>"
-        "Your actual tier depends on exactly how your system is built and used. "
-        "A free scan of your codebase is the fastest way to confirm it."
+        "Your actual classification depends on the system's intended purpose, context, and "
+        "the applicable provisions. A code scan can surface technical signals, but cannot "
+        "determine your legal risk tier."
         "</div>"
     )
 
