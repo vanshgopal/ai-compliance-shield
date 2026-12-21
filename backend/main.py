@@ -589,7 +589,7 @@ async def contact_form(request: Request):
             "message": (
                 "Your message has been saved and an email notification was sent."
                 if notification_sent
-                else "Your message has been saved. Email notification is not configured; please email vgsingh09@gmail.com for a direct reply."
+                else "Your message was received by the website, but email notifications are not configured. Please email vgsingh09@gmail.com for a direct reply."
             ),
         }
     except Exception:
