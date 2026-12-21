@@ -1,21 +1,21 @@
 # AI Compliance Shield — Free Directory & Community Submission Kit
 
 Purpose: get backlinks + early traffic the free way. Copy-paste the fields below into each
-directory/community. Update nothing about pricing/email — these are consistent with the live site.
+directory/community. Verify every listing against the current live website and pricing before submitting.
 
 ---
 
 ## 1. Universal listing fields (the "boilerplate")
 
 - **Company / Product name:** AI Compliance Shield
-- **Tagline:** Automated EU AI Act compliance scanner for SMEs & SaaS
-- **One-line description:** Scan your code against the EU AI Act in ~5 minutes, get a 0–100% compliance score, the specific violations, and a prioritized remediation plan.
+- **Tagline:** Technical EU AI Act code and configuration scanner for AI teams, SMEs, and SaaS companies
+- **One-line description:** Review supported code and configuration for technical signals and potential gaps; get a technical score, findings, and practical follow-up steps.
 - **Long description (150–400 chars):**
-  > AI Compliance Shield helps small software companies comply with the EU AI Act (enforcement live Aug 2, 2026). Upload your codebase or scan locally and receive an automated audit across 15 requirement areas, a compliance score, and a step-by-step remediation plan — including a downloadable PDF report. It's an automated pattern scan, not legal advice, and is purpose-built for small teams without a full compliance department.
+  > AI Compliance Shield is a technical first-pass scanner for supported source-code and configuration files. It surfaces potential EU AI Act-related gaps for engineering teams to review and provides a technical score, findings, and practical next steps. It is not legal advice, a formal conformity assessment, or certification.
 - **Category:** Developer Tools / Compliance / AI Governance / SaaS
 - **Keywords:** EU AI Act, AI compliance, AI audit, AI Act scanner, compliance report, SME SaaS
-- **Website:** https://vgsr.pythonanywhere.com
-- **Pricing:** Free scan; paid plans from ₹24,999/month (Starter), ₹59,999 (Professional), ₹99,999 (Enterprise)
+- **Website:** https://aicomplianceshield.site
+- **Pricing:** Free scan; one-time plans of €99 for 6 months, €199 for 1 year, and €349 for 5 years. Verify current details on the live pricing page.
 - **Logo:** shield icon, blue (#2563EB)
 - **Contact email:** vgsingh09@gmail.com
 
@@ -46,7 +46,7 @@ directory/community. Update nothing about pricing/email — these are consistent
 - Suggested post draft:
   > **I built a free EU AI Act compliance scanner for small SaaS teams**
   > The EU AI Act's main obligations (incl. Article 50 transparency) went live Aug 2, 2026, and small companies are exposed to fines up to €35M/7% of global revenue. Most teams have no idea which obligations apply to them.
-  > I built a free tool that scans your codebase in ~5 minutes and tells you your 0–100% compliance score, the exact rules you're missing, and what to fix. It also generates a PDF report. Totally free for a scan, no signup needed.
+  > I built a free technical first-pass scanner for supported code and configuration. It surfaces potential EU AI Act-related technical gaps for human review and provides practical follow-up steps. It is free to try and requires no signup.
   > Would love feedback from anyone shipping AI or ML features. (Draft in plain language, not a hard sell.)
 
 ### Slack / Discord (founder + AI communities)
