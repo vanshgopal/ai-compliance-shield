@@ -263,6 +263,12 @@ document.addEventListener('DOMContentLoaded', function () {
                 throw new Error('The scan finished, but the server did not return a dashboard URL.');
             }
 
+            if (typeof window.gtag === 'function') {
+                window.gtag('event', 'scan_complete', {
+                    scan_method: method,
+                    event_category: 'engagement'
+                });
+            }
             setStatus('Scan completed successfully. Redirecting to your results...', 'success');
             window.location.href = result.dashboard_url;
         } catch (error) {
