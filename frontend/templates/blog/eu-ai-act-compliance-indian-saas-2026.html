@@ -13,7 +13,7 @@
     <meta name="twitter:title" content="EU AI Act Compliance for Indian SaaS Companies (2026 Guide) | AI Compliance Shield">
     <meta name="twitter:description" content="See how EU AI Act scope may affect Indian SaaS companies serving EU users, which obligations to assess, and how a technical code scan can support an initial review.">
     <meta property="og:title" content="EU AI Act Compliance for Indian SaaS Companies (2026 Guide)">
-    <meta property="og:description" content="Indian SaaS is in the EU AI Act's scope the moment AI output is used in Europe. The 2026 obligations, what to fix first, and a free code-level compliance scan.">
+    <meta property="og:description" content="How the EU AI Act may apply to Indian SaaS providers, which role-based obligations and dates to assess, and how a technical code scan can support an initial review.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://aicomplianceshield.site/blog/eu-ai-act-compliance-indian-saas-2026">
     <link rel="stylesheet" href="/static/style.css">
@@ -109,7 +109,7 @@
             </ul>
             <p>For an Indian SaaS vendor, an EU customer using an AI feature can be an important scope signal. Assess who is the provider and deployer, where the system is placed on the market or put into service, where its output is used, and whether a specific exemption or role-based obligation applies. See the European Commission's <a href="https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act" rel="noopener">AI Act scope guidance</a>.</p>
 
-            <h2>Which AI features get Indian SaaS in trouble</h2>
+            <h2>How the AI Act classifies different AI use cases</h2>
             <p>Not every AI feature is treated equally. The Act has four risk tiers, and enforcement priorities track them:</p>
             <table class="check-table">
                 <thead>
@@ -122,9 +122,9 @@
                         <td>Must tell users they are talking to AI</td>
                     </tr>
                     <tr>
-                        <td>Customer-support summarisers, content tools, translators, marketing copy</td>
-                        <td>Limited / transparency</td>
-                        <td>Disclosure + basic documentation</td>
+                        <td>Summarisation, translation, marketing and other generative features</td>
+                        <td>Depends on intended purpose and use</td>
+                        <td>Check whether specific transparency, marking or other provisions apply; do not assume a single risk tier</td>
                     </tr>
                     <tr>
                         <td>Hiring / screening / evaluation tools for EU employers</td>
@@ -132,9 +132,9 @@
                         <td>Full system: risk management, data governance, logging, human oversight, EU conformity documentation</td>
                     </tr>
                     <tr>
-                        <td>Credit scoring, risk assessment, fraud detection for EU finance</td>
+                        <td>Creditworthiness evaluation of natural persons and certain life/health insurance risk assessment or pricing</td>
                         <td>High-risk (Annex III)</td>
-                        <td>Same high-risk obligations</td>
+                        <td>High-risk obligations apply on the relevant amended timeline; assess the exact intended purpose</td>
                     </tr>
                     <tr>
                         <td>Education / exam scoring for EU institutions</td>
@@ -158,30 +158,30 @@
             <p>Article 22 requires a provider of a high-risk AI system established in a third country to appoint an authorised representative established in the EU before placing that system on the market. This is not a blanket requirement for every non-EU SaaS company or every AI feature; first establish whether the relevant high-risk provider obligations apply.</p>
 
             <h3>3. Technical documentation (Articles 11 and 17)</h3>
-            <p>For high-risk systems you must keep technical documentation that lets authorities assess compliance: model description, training data approach, intended purpose, and evaluation results. Start this file this week — documentation is the most commonly missing item, and it's pure paperwork.</p>
+            <p>Providers of high-risk AI systems must prepare and maintain technical documentation so authorities can assess the system's compliance. The documentation should reflect the system's design, intended purpose, development and evaluation evidence. Check the applicable high-risk timeline before treating these obligations as currently due.</p>
 
             <h3>4. Data governance (Article 10)</h3>
             <p>For high-risk AI systems, Article 10 sets requirements for training, validation and testing data sets, including data governance and examination for relevant biases and gaps. Keep evidence of data sources, preparation, representativeness, bias detection and mitigation where these duties apply. Other data protection and sectoral rules may also apply independently.</p>
 
             <h3>5. Logging and human oversight (Articles 12 and 14)</h3>
-            <p>High-risk systems need automatic event logs and meaningful human oversight. Practical answer: audit trails on AI decisions, with a human review step for consequential outputs (hiring, credit, education).</p>
+            <p>For high-risk AI systems, providers must design for record-keeping and effective human oversight, while deployers have their own oversight duties. Practical controls may include appropriate event logs, review procedures and escalation for consequential outputs. The exact obligation depends on the provider/deployer role.</p>
 
-            <h3>6. Incident reporting</h3>
-            <p>Serious incidents involving your system must be reported to the relevant national authority. Have a playbook owner named — not a policy that no one reads.</p>
+            <h3>6. Serious incident reporting (Article 73)</h3>
+            <p>Providers of high-risk AI systems have serious-incident reporting duties under Article 73. Establish an incident process and accountable owner where this obligation applies; do not assume the same reporting duty applies to every AI product or company.</p>
 
             <h2>A practical 2026 checklist for Indian SaaS exporters</h2>
             <ol>
                 <li><strong>Map your AI features.</strong> List every place your product uses a model, API, or automation. This inventory is your baseline.</li>
                 <li><strong>Assess the intended purpose and risk category</strong> of each feature against the Act's definitions and Annexes. Some employment, credit, education and safety use cases can be high-risk; classification is not based on a product label alone.</li>
-                <li><strong>Fix chatbot disclosure.</strong> Add a clear "you are talking to an AI assistant" banner or message and a way to request human contact. Incremental cost: close to zero.</li>
-                <li><strong>Appoint an EU representative</strong> if you have EU customers and no EU entity. Price of the service: a few hundred euros a year.</li>
+                <li><strong>Review transparency duties.</strong> Check whether your chatbot, synthetic-content generator or deepfake feature triggers Article 50 disclosure or marking requirements. A clear AI notice and a route to human support may also be sensible product-design choices.</li>
+                <li><strong>Check whether an authorised representative is required.</strong> Article 22 applies to providers of high-risk AI systems established in a third country; it is not a blanket rule for every SaaS vendor with EU customers.</li>
                 <li><strong>Draft technical documentation</strong> for each high-risk feature — even a 10-page document is a strong start for a small company.</li>
-                <li><strong>Tie it to your data protection.</strong> Your DPDP Act 2023 compliance (data-mapping, purpose limitation, consent) overlaps heavily with AI Act data governance. Do it once, reuse it twice.</li>
+                <li><strong>Coordinate privacy and AI governance work.</strong> Data mapping and records may be useful across both India's DPDP framework and EU AI Act work, but the laws have different scope, definitions and obligations. Map each requirement separately.</li>
                 <li><strong>Prepare for procurement questions.</strong> EU buyers now ask vendors for AI Act posture in RFPs. A documented, scored answer wins deals; a blank one loses them.</li>
             </ol>
 
             <div class="callout">
-                <strong>Why the DPDP Act is your friend:</strong> India's Digital Personal Data Protection Act 2023 already forces the discipline the AI Act wants — consent, purpose limitation, and accountability records. Build the AI Act documentation on top of that foundation instead of starting from zero.
+                <strong>How existing privacy work can help:</strong> India's DPDP framework may provide useful data maps, purpose records and accountability practices. It does not replace EU AI Act assessments or automatically satisfy the Act's role-specific technical, risk-management or conformity obligations.
             </div>
 
             <h2>How a technical scan can support your review</h2>
