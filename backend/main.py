@@ -7,6 +7,9 @@ import os
 import re
 import json
 import shutil
+import smtplib
+import ssl
+from email.message import EmailMessage
 import time
 from pathlib import Path
 from datetime import datetime
@@ -498,28 +501,99 @@ async def robots():
     return Response(content="User-agent: *\nAllow: /", media_type="text/plain")
 
 
+def _send_contact_notification(lead: dict) -> bool:
+    """Email the site owner when SMTP is configured; never lose the saved lead."""
+    host = os.getenv("SMTP_HOST", "").strip()
+    sender = os.getenv("SMTP_FROM_EMAIL", os.getenv("SMTP_USERNAME", "")).strip()
+    recipient = os.getenv("CONTACT_NOTIFICATION_EMAIL", "vgsingh09@gmail.com").strip()
+    username = os.getenv("SMTP_USERNAME", "").strip()
+    password = os.getenv("SMTP_PASSWORD", "")
+    try:
+        port = int(os.getenv("SMTP_PORT", "587"))
+    except ValueError:
+        return False
+
+    if not host or not sender or not recipient or not username or not password:
+        return False
+
+    email_message = EmailMessage()
+    email_message["Subject"] = "New AI Compliance Shield website enquiry"
+    email_message["From"] = sender
+    email_message["To"] = recipient
+    email_message["Reply-To"] = lead["email"]
+    email_message.set_content(
+        "A new enquiry was submitted on AI Compliance Shield.\n\n"
+        f"Name: {lead['name']}\n"
+        f"Email: {lead['email']}\n"
+        f"Company: {lead['company'] or 'Not provided'}\n\n"
+        f"Message:\n{lead['message']}\n\n"
+        f"Received: {lead['date']}"
+    )
+
+    try:
+        if port == 465:
+            with smtplib.SMTP_SSL(
+                host, port, timeout=15, context=ssl.create_default_context()
+            ) as smtp:
+                smtp.login(username, password)
+                smtp.send_message(email_message)
+        else:
+            with smtplib.SMTP(host, port, timeout=15) as smtp:
+                smtp.ehlo()
+                smtp.starttls(context=ssl.create_default_context())
+                smtp.ehlo()
+                smtp.login(username, password)
+                smtp.send_message(email_message)
+        return True
+    except Exception:
+        return False
+
+
 @app.post("/api/contact")
 async def contact_form(request: Request):
     try:
         body = await request.json()
-        name = body.get("name", "")
-        email = body.get("email", "")
-        company = body.get("company", "")
-        message = body.get("message", "")
+        if not isinstance(body, dict):
+            return {"success": False, "error": "Invalid form submission"}
+
+        name = str(body.get("name", "")).strip()
+        email = str(body.get("email", "")).strip()
+        company = str(body.get("company", "")).strip()
+        message = str(body.get("message", "")).strip()
+
         if not name or not email or not message:
             return {"success": False, "error": "Name, email, and message are required"}
+        if len(name) > 120 or len(email) > 254 or len(company) > 160 or len(message) > 5000:
+            return {"success": False, "error": "Please shorten the submitted information"}
+        if not re.fullmatch(r"[^@\\s]+@[^@\\s]+\\.[^@\\s]+", email):
+            return {"success": False, "error": "Please enter a valid email address"}
+
+        lead = {
+            "name": name,
+            "email": email,
+            "company": company,
+            "message": message,
+            "date": datetime.now().isoformat(),
+        }
         leads_file = DATA_DIR / "contacts.json"
         contacts = []
         if leads_file.exists():
             contacts = json.loads(leads_file.read_text(encoding="utf-8"))
-        contacts.append({
-            "name": name, "email": email, "company": company,
-            "message": message, "date": datetime.now().isoformat(),
-        })
+        contacts.append(lead)
         leads_file.write_text(json.dumps(contacts, indent=2), encoding="utf-8")
-        return {"success": True}
+
+        notification_sent = _send_contact_notification(lead)
+        return {
+            "success": True,
+            "notification_sent": notification_sent,
+            "message": (
+                "Your message has been saved and an email notification was sent."
+                if notification_sent
+                else "Your message has been saved. Email notification is not configured; please email vgsingh09@gmail.com for a direct reply."
+            ),
+        }
     except Exception:
-        return {"success": False, "error": "Failed to send message"}
+        return {"success": False, "error": "Unable to save your message. Please email vgsingh09@gmail.com directly."}
 
 
 @app.post("/api/referral/track")
