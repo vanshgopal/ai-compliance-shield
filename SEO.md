@@ -43,7 +43,7 @@ Add these to your HTML head:
 ### Homepage:
 ```html
 <title>AI Compliance Shield — Free EU AI Act Compliance Scanner</title>
-<meta name="description" content="Check if your AI project complies with the EU AI Act. Free scanner. Avoid €35M fines. Get your compliance score in 5 minutes.">
+<meta name="description" content="Scan supported AI code and configuration for technical signals and potential EU AI Act gaps. Get findings and practical next steps. Start free.">
 <meta name="keywords" content="EU AI Act, AI compliance, AI audit, EU AI Act scanner, AI compliance tool">
 ```
 
@@ -56,7 +56,7 @@ Add these to your HTML head:
 ### Pricing Page:
 ```html
 <title>Pricing — AI Compliance Shield</title>
-<meta name="description" content="Simple pricing for EU AI Act compliance scanning. Start free. Plans from $500/month.">
+<meta name="description" content="Compare one-time EU AI Act technical scanning plans: €99 for 6 months, €199 for 1 year, or €349 for 5 years. Start with a free scan.">
 ```
 
 ## 4. Google Search Console Setup
