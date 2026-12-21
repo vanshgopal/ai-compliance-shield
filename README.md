@@ -2,7 +2,7 @@
 
 ## 🛡️ EU AI Act Compliance Audit Tool for SMEs
 
-An automated compliance scanning, reporting, and remediation planning tool designed to help Small and Medium Enterprises (SMEs) comply with the EU AI Act (Regulation 2024/1689).
+A technical first-pass scanner for supported source-code and configuration files. It surfaces technical signals and potential EU AI Act-related gaps for engineering teams to review; it is not legal advice, a formal conformity assessment, or certification.
 
 ### ⚠️ Important Deadline
 
@@ -17,7 +17,7 @@ Penalties for non-compliance:
 - **Code Scanning**: Detects AI/ML libraries, model training code, and inference pipelines
 - **Configuration Auditing**: Reviews configuration files for AI settings and security issues
 - **API & Dependency Analysis**: Identifies AI service integrations and ML package dependencies
-- **Compliance Scoring**: Calculates overall compliance score based on EU AI Act requirements
+- **Technical Scoring**: Summarises scan findings and potential gaps in supported project files for human review
 - **PDF Reports**: Generates professional compliance reports with detailed findings
 - **Interactive Dashboard**: Visualizes compliance status with charts and metrics
 - **Remediation Planning**: Creates prioritized action plans for achieving compliance
@@ -107,9 +107,11 @@ Open your browser and navigate to: **http://localhost:8000**
 
 | Plan | Price | Features |
 |------|-------|----------|
-| Starter | $500/month | Up to 3 scans/month, basic report |
-| Professional | $1,200/month | Unlimited scans, full dashboard, remediation |
-| Enterprise | $2,000/month | Custom rules, API access, dedicated support |
+| Starter | €99 one-time | 6 months of access |
+| Professional | €199 one-time | 1 year of access |
+| Extended | €349 one-time | 5 years of access |
+
+Paid plans are one-time payments, not recurring subscriptions. See the live [pricing page](https://aicomplianceshield.site/pricing) for current details.
 
 ### 🎯 Target Market
 
