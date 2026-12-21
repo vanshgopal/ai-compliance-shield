@@ -21,6 +21,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import HTMLResponse, JSONResponse, FileResponse, Response, RedirectResponse
 from fastapi.middleware.cors import CORSMiddleware
 from starlette.middleware.base import BaseHTTPMiddleware
+from starlette.concurrency import run_in_threadpool
 from pydantic import BaseModel
 
 from .compliance.eu_ai_act import (
@@ -502,7 +503,7 @@ async def robots():
 
 
 def _send_contact_notification(lead: dict) -> bool:
-    """Email the site owner when SMTP is configured; never lose the saved lead."""
+    """Send the site owner an email notification when SMTP is configured."""
     host = os.getenv("SMTP_HOST", "").strip()
     sender = os.getenv("SMTP_FROM_EMAIL", os.getenv("SMTP_USERNAME", "")).strip()
     recipient = os.getenv("CONTACT_NOTIFICATION_EMAIL", "vgsingh09@gmail.com").strip()
@@ -582,7 +583,7 @@ async def contact_form(request: Request):
         contacts.append(lead)
         leads_file.write_text(json.dumps(contacts, indent=2), encoding="utf-8")
 
-        notification_sent = _send_contact_notification(lead)
+        notification_sent = await run_in_threadpool(_send_contact_notification, lead)
         return {
             "success": True,
             "notification_sent": notification_sent,
