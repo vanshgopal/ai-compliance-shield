@@ -161,6 +161,12 @@
             });
             const data = await res.json();
             if (data.success) {
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', 'generate_lead', {
+                        lead_source: 'contact_form',
+                        event_category: 'engagement'
+                    });
+                }
                 alert(data.message || 'Your message has been saved. For a direct reply, email vgsingh09@gmail.com.');
                 form.reset();
             } else {
