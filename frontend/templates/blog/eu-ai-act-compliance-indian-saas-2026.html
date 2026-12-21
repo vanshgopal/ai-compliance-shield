@@ -92,22 +92,22 @@
             <div class="article-head">
                 <span class="tag">FOR INDIAN SAAS TEAMS</span>
                 <h1>EU AI Act Compliance for Indian SaaS Companies (2026 Guide)</h1>
-                <p style="font-size:18px; color:#4B5563;">India is the world's second-largest SaaS ecosystem, and a big part of it already sells to European customers. The EU AI Act applies to you even though your company is in Bengaluru, Pune, or Noida. Here's what to do about it.</p>
-                <div class="article-meta">Last updated: August 2026 · ~7 min read</div>
+                <p style="font-size:18px; color:#4B5563;">Indian SaaS providers serving European customers may fall within the EU AI Act's scope, depending on their role, where systems are placed on the market or put into service, and where outputs are used. Here's how to assess the relevant facts.</p>
+                <div class="article-meta">Updated: December 21, 2026 · ~7 min read</div>
             </div>
 
             <div class="callout warn">
-                <strong>The EU AI Act does not care where your company is registered.</strong> Its scope is extraterritorial: if your AI system's output is used by someone in the European Union, you are in scope — no EU office, no EU entity, no EU bank account required. Enforcement powers came into force <strong>August 2, 2026</strong>.
+                <strong>The EU AI Act can apply to organisations established outside the EU.</strong> Article 2 covers, among others, providers placing AI systems on the EU market or putting them into service there, and providers or deployers established in a third country where the system's output is used in the EU. Whether a particular company or feature is in scope depends on its role and facts. Many provisions became applicable on <strong>August 2, 2026</strong>, but high-risk obligations have later application dates.
             </div>
 
             <h2>Yes, the AI Act applies to Indian SaaS</h2>
-            <p>Under <strong>Article 2 of the AI Act (Regulation (EU) 2024/1689)</strong>, the law covers three cases — and two of them hit Indian companies directly:</p>
+            <p>Under <strong>Article 2 of Regulation (EU) 2024/1689</strong>, relevant scope tests include whether a provider places an AI system on the EU market or puts it into service in the EU, and whether a provider or deployer established outside the EU is covered because the system's output is used in the EU. Check the specific role and activity rather than assuming every AI feature is automatically in scope:</p>
             <ul>
-                <li><strong>You place AI systems on the EU market</strong> — even through a reseller or marketplaces like AWS Marketplace or Azure.</li>
-                <li><strong>You put AI systems into service in the EU</strong>.</li>
-                <li><strong>Your AI system's output is used in the EU</strong> — this is the big one for SaaS. Your European customers using your platform puts every AI feature they touch in scope.</li>
+                <li><strong>You are a provider placing an AI system on the EU market</strong> or putting it into service in the EU.</li>
+                <li><strong>You are a deployer established in the EU</strong> using an AI system in that capacity.</li>
+                <li><strong>You are a provider or deployer established outside the EU</strong> and the system's output is used in the EU, subject to the Act's specific scope and role provisions.</li>
             </ul>
-            <p>In plain terms: the moment an EU-based company logs into your SaaS and uses an AI feature — a chatbot, a recommendation engine, a credit or hiring module, a content-generation tool — that feature sits inside the AI Act's jurisdiction.</p>
+            <p>For an Indian SaaS vendor, an EU customer using an AI feature can be an important scope signal. Assess who is the provider and deployer, where the system is placed on the market or put into service, where its output is used, and whether a specific exemption or role-based obligation applies. See the European Commission's <a href="https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act" rel="noopener">AI Act scope guidance</a>.</p>
 
             <h2>Which AI features get Indian SaaS in trouble</h2>
             <p>Not every AI feature is treated equally. The Act has four risk tiers, and enforcement priorities track them:</p>
@@ -148,20 +148,20 @@
                     </tr>
                 </tbody>
             </table>
-            <p>Fines for non-compliance run to <strong>€35 million or 7% of global turnover</strong> for the worst cases — more detail in our <a href="/blog/eu-ai-act-fines-2026" style="color:#2563EB;">EU AI Act fines guide</a>.</p>
+            <p>Administrative fines can reach <strong>€35 million or 7% of worldwide annual turnover</strong> for the most serious prohibited-practice infringements, subject to the Act's rules on calculation and proportionality. See our <a href="/blog/eu-ai-act-fines-2026" style="color:#2563EB;">EU AI Act fines guide</a> and the Commission's <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" rel="noopener">AI Act overview and timeline</a>.</p>
 
             <h2>The six obligations that matter most for Indian SaaS</h2>
-            <h3>1. Article 50 transparency (live now, cheapest to fix)</h3>
-            <p>Chatbots must disclose they're AI before or during the interaction, and users must be able to flag content as synthetic. This is in force <strong>now</strong>, applies to nearly every SaaS chatbot, and is trivially checkable by EU regulators — they run automated sweeps.</p>
+            <h3>1. Article 50 transparency (applicable from August 2, 2026)</h3>
+            <p>In-scope interactive AI systems must inform people that they are interacting with AI unless this is obvious from the circumstances. Providers of systems that generate synthetic content have marking obligations, while deployers of deepfake systems have disclosure obligations, subject to the Article 50 conditions and exceptions. Review the specific role and output type; do not assume one disclosure rule covers every product.</p>
 
-            <h3>2. EU representative (Article 22)</h3>
-            <p>If you are established outside the EU and don't have an EU presence, you must appoint a written <strong>EU representative</strong> — a natural or legal person in the EU who liaises with authorities. A growing industry of rep services exists for precisely this, at modest cost.</p>
+            <h3>2. Authorised representative for certain high-risk providers (Article 22)</h3>
+            <p>Article 22 requires a provider of a high-risk AI system established in a third country to appoint an authorised representative established in the EU before placing that system on the market. This is not a blanket requirement for every non-EU SaaS company or every AI feature; first establish whether the relevant high-risk provider obligations apply.</p>
 
             <h3>3. Technical documentation (Articles 11 and 17)</h3>
             <p>For high-risk systems you must keep technical documentation that lets authorities assess compliance: model description, training data approach, intended purpose, and evaluation results. Start this file this week — documentation is the most commonly missing item, and it's pure paperwork.</p>
 
             <h3>4. Data governance (Article 10)</h3>
-            <p>Training and inference data must be examined for bias, gaps, and errors. For productised AI you should document where data comes from, your bias checks, and your drift monitoring.</p>
+            <p>For high-risk AI systems, Article 10 sets requirements for training, validation and testing data sets, including data governance and examination for relevant biases and gaps. Keep evidence of data sources, preparation, representativeness, bias detection and mitigation where these duties apply. Other data protection and sectoral rules may also apply independently.</p>
 
             <h3>5. Logging and human oversight (Articles 12 and 14)</h3>
             <p>High-risk systems need automatic event logs and meaningful human oversight. Practical answer: audit trails on AI decisions, with a human review step for consequential outputs (hiring, credit, education).</p>
@@ -172,7 +172,7 @@
             <h2>A practical 2026 checklist for Indian SaaS exporters</h2>
             <ol>
                 <li><strong>Map your AI features.</strong> List every place your product uses a model, API, or automation. This inventory is your baseline.</li>
-                <li><strong>Classify each feature</strong> into the risk table above. Most will be transparency-tier; the HR / credit / education / safety ones are high-risk.</li>
+                <li><strong>Assess the intended purpose and risk category</strong> of each feature against the Act's definitions and Annexes. Some employment, credit, education and safety use cases can be high-risk; classification is not based on a product label alone.</li>
                 <li><strong>Fix chatbot disclosure.</strong> Add a clear "you are talking to an AI assistant" banner or message and a way to request human contact. Incremental cost: close to zero.</li>
                 <li><strong>Appoint an EU representative</strong> if you have EU customers and no EU entity. Price of the service: a few hundred euros a year.</li>
                 <li><strong>Draft technical documentation</strong> for each high-risk feature — even a 10-page document is a strong start for a small company.</li>
