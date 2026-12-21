@@ -565,7 +565,7 @@ async def contact_form(request: Request):
             return {"success": False, "error": "Name, email, and message are required"}
         if len(name) > 120 or len(email) > 254 or len(company) > 160 or len(message) > 5000:
             return {"success": False, "error": "Please shorten the submitted information"}
-        if not re.fullmatch(r"[^@\\s]+@[^@\\s]+\\.[^@\\s]+", email):
+        if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email):
             return {"success": False, "error": "Please enter a valid email address"}
 
         lead = {
