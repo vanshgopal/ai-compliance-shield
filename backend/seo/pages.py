@@ -518,8 +518,8 @@ def _description_for(key, data):
     # Unique, readable snippets for each industry page. Avoid repetitive
     # boilerplate and keep descriptions within typical search-result lengths.
     return (
-        f"EU AI Act guidance for {data['title']}: key risk considerations, obligations and "
-        f"practical controls. Scan supported code for technical signals and potential gaps."
+        f"EU AI Act guidance for {data['title']}: key obligations, risk considerations and "
+        f"practical steps for teams using AI."
     )
 
 
