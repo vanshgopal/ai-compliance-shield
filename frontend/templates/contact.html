@@ -31,7 +31,9 @@
         .contact h1 { font-size: 36px; color: #111827; }
         .contact p { color: #374151; line-height: 1.75; font-size: 16px; }
         .contact-card { background: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 12px; padding: 20px 24px; margin: 16px 0; }
-        .contact-card h3 { margin: 0 0 8px; color: #111827; }
+        .contact-card h2 { margin: 0 0 8px; color: #111827; font-size: 22px; }
+        .contact-card ul { color: #374151; line-height: 1.75; padding-left: 22px; }
+        .contact-card a { color: #2563EB; }
         .contact-form label { display:block; margin: 14px 0 6px; font-weight:600; color:#111827; }
         .contact-form input, .contact-form textarea { width:100%; padding:11px; border:1px solid #D1D5DB; border-radius:8px; font-size:15px; box-sizing:border-box; }
         .btn-submit { background:#2563EB; color:#fff; border:none; padding:13px 24px; border-radius:8px; font-weight:700; cursor:pointer; margin-top:16px; }
@@ -60,10 +62,10 @@
 
         <main class="contact">
             <h1>Contact Us</h1>
-            <p>Questions about pricing, the EU AI Act, or a compliance report? We typically respond within one business day.</p>
+            <p>Questions about pricing, the EU AI Act, or a scan result? Use the form below or email us directly for a reply.</p>
 
             <div class="contact-card">
-                <h3>Business details</h3>
+                <h2>Business details</h2>
                 <p><strong>Business name:</strong> Vansh Singh (Sole Proprietorship)</p>
                 <p><strong>Email:</strong> <a href="mailto:vgsingh09@gmail.com" style="color:#2563EB;">vgsingh09@gmail.com</a></p>
                 <p><strong>Business inquiries:</strong> <a href="mailto:vgsingh09@gmail.com" style="color:#2563EB;">vgsingh09@gmail.com</a></p>
@@ -71,7 +73,7 @@
             </div>
 
             <div class="contact-card">
-                <h3>Send us a message</h3>
+                <h2>Send us a message</h2>
                 <form class="contact-form" id="contactForm">
                     <label>Your name</label>
                     <input type="text" name="name" required>
@@ -83,6 +85,23 @@
                     <textarea name="message" rows="5" required></textarea>
                     <button type="submit" class="btn-submit">Send Message</button>
                 </form>
+            </div>
+
+            <div class="contact-card">
+                <h2>How we can help</h2>
+                <p>Contact us about product features, access plans, scan results, technical support, or potential business partnerships. AI Compliance Shield reviews supported source-code and configuration files for technical signals and potential gaps that your team can investigate.</p>
+                <p>The scanner is a technical first-pass aid. It does not replace legal advice, a formal conformity assessment, or independent review of your AI system.</p>
+                <ul>
+                    <li><strong>Product questions:</strong> Tell us what type of AI product or workflow you are building.</li>
+                    <li><strong>Scan support:</strong> Include the page or step where you encountered a problem and what happened.</li>
+                    <li><strong>Plans:</strong> See our <a href="/pricing">current EUR plans</a> before asking about access.</li>
+                </ul>
+            </div>
+
+            <div class="contact-card">
+                <h2>Protect sensitive information</h2>
+                <p>Please do not include passwords, API keys, private source code, customer records, or other confidential information in this form. Use non-sensitive examples when describing a scanner issue. For direct email, contact <a href="mailto:vgsingh09@gmail.com">vgsingh09@gmail.com</a>.</p>
+                <p>For background on the product, see <a href="/features">scanner features</a>, <a href="/how-it-works">how the scan works</a>, and our <a href="/resources">EU AI Act resources</a>.</p>
             </div>
         </main>
 
@@ -142,7 +161,7 @@
             });
             const data = await res.json();
             if (data.success) {
-                alert('Thank you! Your message has been received. We will reply within one business day.');
+                alert(data.message || 'Your message has been saved. For a direct reply, email vgsingh09@gmail.com.');
                 form.reset();
             } else {
                 alert(data.error || 'Something went wrong. Please try again.');
